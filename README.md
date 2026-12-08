@@ -10,4 +10,13 @@
 - Learning Rust.
 - Ask me about Go and Node.js.
 
+**[Warehouse Builder](https://mappie-grofers.github.io/mappie-grofers/game/)**: a small game. Build a warehouse one station at a time, from unloading to dispatch.
+
+<a href="https://mappie-grofers.github.io/mappie-grofers/game/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/game-dark.svg">
+    <img src="assets/game-light.svg" alt="Play Warehouse Builder. Crates move through unloading, putaway, migration, audit, picking, packaging and dispatch." width="100%">
+  </picture>
+</a>
+
 [maheshpaliwal.com](https://www.maheshpaliwal.com)

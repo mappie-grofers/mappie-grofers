@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 250" width="830" height="250" role="img" aria-labelledby="t d">
+<title id="t">Warehouse Builder</title>
+<desc id="d">Crates move along a belt through seven stations: unloading, putaway, migration, audit, picking, packaging and dispatch. Below is a button that reads Play Warehouse Builder.</desc>
+<style>
+.k{animation:ride 16s infinite}
+.g{animation:lit 2s infinite}
+.pb{transform-box:fill-box;transform-origin:left center;animation:work 2s infinite}
+.belt{animation:roll 1.2s linear infinite}
+.l{font:600 21px -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;fill:#e6edf3}
+.cta{font:600 19px -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;fill:#0d1117}
+@keyframes ride{0%{transform:translateX(-45px);animation-timing-function:cubic-bezier(.5,0,.2,1)}6.875%{transform:translateX(70px);animation-timing-function:linear}12.5%{transform:translateX(70px);animation-timing-function:cubic-bezier(.5,0,.2,1)}19.375%{transform:translateX(185px);animation-timing-function:linear}25%{transform:translateX(185px);animation-timing-function:cubic-bezier(.5,0,.2,1)}31.875%{transform:translateX(300px);animation-timing-function:linear}37.5%{transform:translateX(300px);animation-timing-function:cubic-bezier(.5,0,.2,1)}44.375%{transform:translateX(415px);animation-timing-function:linear}50%{transform:translateX(415px);animation-timing-function:cubic-bezier(.5,0,.2,1)}56.875%{transform:translateX(530px);animation-timing-function:linear}62.5%{transform:translateX(530px);animation-timing-function:cubic-bezier(.5,0,.2,1)}69.375%{transform:translateX(645px);animation-timing-function:linear}75%{transform:translateX(645px);animation-timing-function:cubic-bezier(.5,0,.2,1)}81.875%{transform:translateX(760px);animation-timing-function:linear}87.5%{transform:translateX(760px);animation-timing-function:cubic-bezier(.5,0,.2,1)}94.375%{transform:translateX(875px);animation-timing-function:linear}100%{transform:translateX(875px)}}
+@keyframes lit{0%,50%{fill-opacity:.04;stroke-opacity:.5}61%,92%{fill-opacity:.2;stroke-opacity:1}100%{fill-opacity:.04;stroke-opacity:.5}}
+@keyframes work{0%,55%{transform:scaleX(0);opacity:1}94%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes roll{to{stroke-dashoffset:-12}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<pattern id="dots" x="2.25" y="5" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="6.5" height="6.5" rx="1.6" fill="#8b949e" fill-opacity="0.2"/></pattern>
+<radialGradient id="fadeg" cx=".5" cy=".5" r=".5"><stop offset=".5" stop-color="#fff"/><stop offset=".82" stop-color="#fff" stop-opacity=".4"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="830" height="196"><rect width="830" height="196" fill="url(#fadeg)"/></mask>
+<linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="70" y1="0" x2="760" y2="0"><stop offset="0" stop-color="#35d0f2"/><stop offset="0.333" stop-color="#8f9bff"/><stop offset="0.667" stop-color="#ff5fa2"/><stop offset="1" stop-color="#ffb347"/></linearGradient>
+<g id="c" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" fill="currentColor"><path d="M0-22 20-11 20 11 0 22-20 11-20-11z" fill="#0d1117" stroke="none"/><path d="M0-22 20-11 0 0-20-11z" fill-opacity=".30"/><path d="M-20-11 0 0 0 22-20 11z" fill-opacity=".17"/><path d="M20-11 0 0 0 22 20 11z" fill-opacity=".08"/><path d="M-20-3.7 0 7.3M-20 3.7 0 14.7M20-3.7 0 7.3M20 3.7 0 14.7" fill="none" stroke-opacity=".6"/></g>
+</defs>
+<rect x="0" y="5" width="830" height="187" fill="url(#dots)" mask="url(#fade)"/>
+<path d="M12 118H818" stroke="url(#flow)" stroke-width="2" stroke-opacity=".45" fill="none"/>
+<path class="belt" d="M12 123H818" stroke="#9da7b3" stroke-width="3" stroke-opacity=".55" stroke-dasharray="2 10" fill="none"/>
+<rect class="g" x="43" y="67" width="54" height="54" rx="10" fill="#35d0f2" fill-opacity=".2" stroke="#35d0f2" stroke-width="2"/>
+<rect x="50" y="129" width="40" height="3.5" rx="1.75" fill="#9da7b3" fill-opacity=".3"/>
+<rect class="pb" x="50" y="129" width="40" height="3.5" rx="1.75" fill="#35d0f2"/>
+<path d="M70 61V50" stroke="#35d0f2" stroke-width="2" stroke-linecap="round"/>
+<text class="l" x="70" y="41" text-anchor="middle">Unloading</text>
+<rect class="g" x="158" y="67" width="54" height="54" rx="10" fill="#62b6f8" fill-opacity=".2" stroke="#62b6f8" stroke-width="2"/>
+<rect x="165" y="129" width="40" height="3.5" rx="1.75" fill="#9da7b3" fill-opacity=".3"/>
+<rect class="pb" x="165" y="129" width="40" height="3.5" rx="1.75" fill="#62b6f8"/>
+<path d="M185 139V150" stroke="#62b6f8" stroke-width="2" stroke-linecap="round"/>
+<text class="l" x="185" y="174" text-anchor="middle">Putaway</text>
+<rect class="g" x="273" y="67" width="54" height="54" rx="10" fill="#8f9bff" fill-opacity=".2" stroke="#8f9bff" stroke-width="2"/>
+<rect x="280" y="129" width="40" height="3.5" rx="1.75" fill="#9da7b3" fill-opacity=".3"/>
+<rect class="pb" x="280" y="129" width="40" height="3.5" rx="1.75" fill="#8f9bff"/>
+<path d="M300 61V50" stroke="#8f9bff" stroke-width="2" stroke-linecap="round"/>
+<text class="l" x="300" y="41" text-anchor="middle">Migration</text>
+<rect class="g" x="388" y="67" width="54" height="54" rx="10" fill="#c77dd0" fill-opacity=".2" stroke="#c77dd0" stroke-width="2"/>
+<rect x="395" y="129" width="40" height="3.5" rx="1.75" fill="#9da7b3" fill-opacity=".3"/>
+<rect class="pb" x="395" y="129" width="40" height="3.5" rx="1.75" fill="#c77dd0"/>
+<path d="M415 139V150" stroke="#c77dd0" stroke-width="2" stroke-linecap="round"/>
+<text class="l" x="415" y="174" text-anchor="middle">Audit</text>
+<rect class="g" x="503" y="67" width="54" height="54" rx="10" fill="#ff5fa2" fill-opacity=".2" stroke="#ff5fa2" stroke-width="2"/>
+<rect x="510" y="129" width="40" height="3.5" rx="1.75" fill="#9da7b3" fill-opacity=".3"/>
+<rect class="pb" x="510" y="129" width="40" height="3.5" rx="1.75" fill="#ff5fa2"/>
+<path d="M530 61V50" stroke="#ff5fa2" stroke-width="2" stroke-linecap="round"/>
+<text class="l" x="530" y="41" text-anchor="middle">Picking</text>
+<rect class="g" x="618" y="67" width="54" height="54" rx="10" fill="#ff8974" fill-opacity=".2" stroke="#ff8974" stroke-width="2"/>
+<rect x="625" y="129" width="40" height="3.5" rx="1.75" fill="#9da7b3" fill-opacity=".3"/>
+<rect class="pb" x="625" y="129" width="40" height="3.5" rx="1.75" fill="#ff8974"/>
+<path d="M645 139V150" stroke="#ff8974" stroke-width="2" stroke-linecap="round"/>
+<text class="l" x="645" y="174" text-anchor="middle">Packaging</text>
+<rect class="g" x="733" y="67" width="54" height="54" rx="10" fill="#ffb347" fill-opacity=".2" stroke="#ffb347" stroke-width="2"/>
+<rect x="740" y="129" width="40" height="3.5" rx="1.75" fill="#9da7b3" fill-opacity=".3"/>
+<rect class="pb" x="740" y="129" width="40" height="3.5" rx="1.75" fill="#ffb347"/>
+<path d="M760 61V50" stroke="#ffb347" stroke-width="2" stroke-linecap="round"/>
+<text class="l" x="760" y="41" text-anchor="middle">Dispatch</text>
+<g class="k" style="transform:translateX(70px);animation-delay:-0s"><use href="#c" transform="translate(0 94) scale(.62)" color="#e6edf3"/></g>
+<g class="k" style="transform:translateX(185px);animation-delay:-2s"><use href="#c" transform="translate(0 94) scale(.62)" color="#e6edf3"/></g>
+<g class="k" style="transform:translateX(300px);animation-delay:-4s"><use href="#c" transform="translate(0 94) scale(.62)" color="#e6edf3"/></g>
+<g class="k" style="transform:translateX(415px);animation-delay:-6s"><use href="#c" transform="translate(0 94) scale(.62)" color="#e6edf3"/></g>
+<g class="k" style="transform:translateX(530px);animation-delay:-8s"><use href="#c" transform="translate(0 94) scale(.62)" color="#e6edf3"/></g>
+<g class="k" style="transform:translateX(645px);animation-delay:-10s"><use href="#c" transform="translate(0 94) scale(.62)" color="#e6edf3"/></g>
+<g class="k" style="transform:translateX(760px);animation-delay:-12s"><use href="#c" transform="translate(0 94) scale(.62)" color="#e6edf3"/></g>
+<g class="k" style="transform:translateX(-45px);animation-delay:-14s"><use href="#c" transform="translate(0 94) scale(.62)" color="#e6edf3"/></g>
+<rect x="277" y="203" width="276" height="40" rx="20" fill="#e6edf3"/>
+<path d="M303 215v16l13-8z" fill="#0d1117"/>
+<text class="cta" x="327" y="229.5">Play Warehouse Builder</text>
+</svg>
