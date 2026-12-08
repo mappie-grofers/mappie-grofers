@@ -7,6 +7,7 @@
 .rb{opacity:0;animation:runb 7s linear infinite}
 .b{font:500 27px -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;fill:#9da7b3;letter-spacing:.2px;animation:rise .9s cubic-bezier(.2,.8,.2,1) 2.7s both}
 .g{animation:fadein 2.2s ease-out 0.3s both}
+.cr{transform-box:fill-box;transform-origin:center;animation:float 7s ease-in-out infinite alternate}
 .ga{animation:drift 9s ease-in-out 0s infinite alternate}
 .gb{animation:drift 11s ease-in-out 0s infinite alternate-reverse}
 .rp{opacity:0;transform-box:fill-box;transform-origin:center;animation:ripple 7.2s cubic-bezier(.2,.6,.3,1) 3.05s infinite}
@@ -19,6 +20,7 @@
 @keyframes runb{0%{opacity:1;transform:translateX(0)}100%{opacity:1;transform:translateX(-930px)}}
 @keyframes rise{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:translateY(0)}}
 @keyframes fadein{0%{opacity:0}100%{opacity:1}}
+@keyframes float{0%{transform:translate(-5px,8px) rotate(-6deg)}100%{transform:translate(6px,-10px) rotate(7deg)}}
 @keyframes drift{0%{transform:translateX(-70px)}100%{transform:translateX(70px)}}
 @keyframes ripple{0%{opacity:1;transform:scale(.12)}24%{opacity:0;transform:scale(7)}100%{opacity:0;transform:scale(7)}}
 @keyframes ring{0%{opacity:.9;transform:scale(.12)}22%{opacity:0;transform:scale(6.4)}100%{opacity:0;transform:scale(6.4)}}
@@ -38,10 +40,29 @@
 <filter id="blur" x="-40%" y="-90%" width="180%" height="280%"><feGaussianBlur stdDeviation="34"/></filter>
 <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter>
 <mask id="rip" maskUnits="userSpaceOnUse" x="0" y="0" width="830" height="270"><circle class="rp" cx="415" cy="98.25" r="62" fill="none" stroke="#fff" stroke-width="30" filter="url(#soft)"/></mask>
+<g id="crate" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"><path d="M0-22 20-11 0 0-20-11z" fill="currentColor" fill-opacity=".20" vector-effect="non-scaling-stroke"/><path d="M-20-11 0 0 0 22-20 11z" fill="currentColor" fill-opacity=".11" vector-effect="non-scaling-stroke"/><path d="M20-11 0 0 0 22 20 11z" fill="currentColor" fill-opacity=".05" vector-effect="non-scaling-stroke"/><path d="M-20-3.7 0 7.3M-20 3.7 0 14.7M20-3.7 0 7.3M20 3.7 0 14.7M-10-16.5 10-5.5" fill="none" stroke-opacity=".55" vector-effect="non-scaling-stroke"/></g>
 </defs>
 <g class="g">
 <ellipse class="ga" cx="285" cy="98.25" rx="230" ry="44" fill="#00add8" fill-opacity="0.2" filter="url(#blur)"/>
 <ellipse class="gb" cx="565" cy="102.25" rx="210" ry="40" fill="#ff3d8b" fill-opacity="0.15" filter="url(#blur)"/>
+</g>
+<g class="g">
+<g class="cr" opacity="0.62" style="animation-duration:5.2s;animation-delay:0s"><use href="#crate" transform="translate(52 44) scale(1.0)" color="#35d0f2"/></g>
+<g class="cr" opacity="0.38" style="animation-duration:6.57s;animation-delay:-2.3s"><use href="#crate" transform="translate(148 22) scale(0.5)" color="#ff5fa2"/></g>
+<g class="cr" opacity="0.4" style="animation-duration:7.94s;animation-delay:-4.6s"><use href="#crate" transform="translate(262 40) scale(0.62)" color="#8f9bff"/></g>
+<g class="cr" opacity="0.34" style="animation-duration:9.31s;animation-delay:-6.9s"><use href="#crate" transform="translate(388 20) scale(0.46)" color="#ffb347"/></g>
+<g class="cr" opacity="0.4" style="animation-duration:6.08s;animation-delay:-0.2s"><use href="#crate" transform="translate(512 38) scale(0.58)" color="#35d0f2"/></g>
+<g class="cr" opacity="0.36" style="animation-duration:7.45s;animation-delay:-2.5s"><use href="#crate" transform="translate(640 24) scale(0.5)" color="#ff5fa2"/></g>
+<g class="cr" opacity="0.6" style="animation-duration:8.82s;animation-delay:-4.8s"><use href="#crate" transform="translate(778 48) scale(0.95)" color="#8f9bff"/></g>
+<g class="cr" opacity="0.4" style="animation-duration:5.59s;animation-delay:-7.1s"><use href="#crate" transform="translate(22 132) scale(0.55)" color="#ffb347"/></g>
+<g class="cr" opacity="0.42" style="animation-duration:6.96s;animation-delay:-0.4s"><use href="#crate" transform="translate(808 136) scale(0.6)" color="#35d0f2"/></g>
+<g class="cr" opacity="0.52" style="animation-duration:8.33s;animation-delay:-2.7s"><use href="#crate" transform="translate(70 214) scale(0.8)" color="#ff5fa2"/></g>
+<g class="cr" opacity="0.34" style="animation-duration:9.7s;animation-delay:-5s"><use href="#crate" transform="translate(118 250) scale(0.42)" color="#8f9bff"/></g>
+<g class="cr" opacity="0.54" style="animation-duration:6.47s;animation-delay:-7.3s"><use href="#crate" transform="translate(752 216) scale(0.85)" color="#ffb347"/></g>
+<g class="cr" opacity="0.34" style="animation-duration:7.84s;animation-delay:-0.6s"><use href="#crate" transform="translate(706 252) scale(0.44)" color="#35d0f2"/></g>
+<g class="cr" opacity="0.22" style="animation-duration:9.21s;animation-delay:-2.9s"><use href="#crate" transform="translate(330 100) scale(0.5)" color="#8f9bff"/></g>
+<g class="cr" opacity="0.22" style="animation-duration:5.98s;animation-delay:-5.2s"><use href="#crate" transform="translate(560 96) scale(0.56)" color="#ff5fa2"/></g>
+<g class="cr" opacity="0.2" style="animation-duration:7.35s;animation-delay:-7.5s"><use href="#crate" transform="translate(205 120) scale(0.4)" color="#35d0f2"/></g>
 </g>
 <g mask="url(#fade)">
 <rect x="0" y="14" width="830" height="171" fill="url(#dots)"/>
